@@ -1,0 +1,63 @@
+<script type="text/javascript">
+	let biblioteca= []
+	let jogos= {
+		nome: "Minecraft",
+		Genero: "Sand-box e ação aventura" ,
+		Ano: "2011" ,
+		Nota: "7,5" ,
+		online: true
+	}
+	biblioteca.push(jogos)
+    
+     jogos= {
+		nome: "Terraria",
+		Genero: "Sobrevivencia" ,
+		Ano: "2011" ,
+		Nota: "9" ,
+		online: true
+	}
+	biblioteca.push(jogos)
+
+	 jogos= {
+		nome: "Clair Obscur: Expedition 33",
+		Genero: "Rpg de turno" ,
+		Ano: "2025" ,
+		Nota: "10" ,
+		online: false
+	}
+	biblioteca.push(jogos)
+    function nome (){
+	for (let i=0; i<biblioteca.length; i++){
+
+		document.write("<br> O nome do jogo: "+ biblioteca[i].nome+ "<br> Ano de lancamento: "+ biblioteca[i].Ano + "<br> Nota: "+biblioteca[i].Nota)
+		}
+	}
+    nome()
+	function nota (){
+	for (let i=0; i<biblioteca.length; i++){
+			if (biblioteca[i].Nota>9){
+
+			document.write("<br> Os jogos com nota nove ou acima são: "+biblioteca[i].nome+ "<br> Com a nota de: <br>"+biblioteca[i].Nota)
+		}
+	}
+}
+	nota()
+	function genero () {
+		var modo=prompt(" Digite o nome de um genero que esteja na nossa biblioteca")
+
+	    for (var i=0; i<biblioteca.length; i++){
+		 if (modo==biblioteca[i].Genero){
+			document.write("<br> O jogo que foi digitado e: "+biblioteca[i].nome)
+
+		}
+	 }
+    }
+
+	genero()
+    	for (let i=0; i<biblioteca.length; i++){
+
+		if (biblioteca>=8){
+			document.write("<br> O jogo com a nota maior ou igual a 8 sao: "+biblioteca[i].nome+"<br> e os jogos que possuem ou não online são: "+biblioteca[i].online)
+		}
+	}
+</script>

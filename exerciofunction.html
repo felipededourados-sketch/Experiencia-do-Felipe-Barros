@@ -1,0 +1,65 @@
+<script type="text/javascript">
+	function menu (){
+	  let opcao
+	  while (opcao != 0) {
+      opcao=+prompt("Digite o que esta no menu \n 1 - Somar dois numeros \n 2 - Verificar se o numero e par \n 3 calcular as tres notas \n 4 - mostrar contagem de 1 a N \n 0 - Sair")
+     
+      
+       if (opcao == 1){
+       	 soma ()
+       }
+
+       if (opcao == 2){
+       	parouimpar ()
+       }
+
+       if (opcao == 3){
+       	 media ()
+       }
+
+       if (opcao == 4) {
+       	 contagem ()
+       }
+      }
+	}
+   
+	menu ()
+
+	function soma () {
+		let soma1, soma2, total
+		soma1=+prompt("Digite um numero para somar")
+		soma2=+prompt("Digite outro numero para somar")
+        total=soma1+soma2
+		alert ("A soma dos numeros e de: "+total)
+	}
+
+
+	function parouimpar () {
+		let num=+prompt("Digite um numero")
+		if (num%2 == 0){
+			alert ("Par")
+		}else{
+			alert ("Impar")
+		}
+	}
+
+
+	function media () {
+		let num1, num2, num3, div, total
+		num1=+prompt("Digite um numero")
+		num2=+prompt("Digite um numero")
+	    num3=+prompt("Digite um numero")
+	    div=3
+	    total=num1+ num2+ num3
+	    total=total/div
+	    alert("A media e de: "+total)
+	}
+
+
+	function contagem () {
+		let num=+prompt("Digite um numero")
+		for (let i=1; i<=num; i++){
+		    alert("Contagem"+i)
+		} 
+	}
+</script>

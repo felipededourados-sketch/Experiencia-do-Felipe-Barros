@@ -1,0 +1,18 @@
+<script type="text/javascript">
+	let produto = {}
+    produto.nome= "Mouse Gamer"
+    produto.preco= 120
+    produto.estoque= 15
+    produto.categoria = "perifericos"
+    produto.estoque= produto.estoque-3
+    produto.disponivel
+    if (produto.estoque>0){
+    	produto.disponivel=true
+    }else{
+    	produto.disponivel=false
+    }
+    document.write("Produto: "+produto.nome+ '<br>')
+    document.write("preco: "+produto.preco+ '<br>')
+    document.write("estoque: "+produto.estoque+ '<br>')
+    document.write("disponivel: "+produto.disponivel)
+</script>
